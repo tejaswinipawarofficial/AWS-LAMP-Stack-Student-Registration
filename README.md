@@ -60,8 +60,31 @@ User / Web Browser
 - Database credentials excluded from the public repository.
 
 ## 📸 Project Screenshots
+## 📸 Project Screenshots
 
-Project screenshots will be added here.
+### 1. AWS EC2 Running Instance
+![EC2](ec2-instance.png)
+
+### 2. Apache Installation
+![Apache](apache-installation.png)
+
+### 3. PHP Installation
+![PHP](php-installation.png)
+
+### 4. MariaDB Installation
+![MariaDB](mariadb-installation.png)
+
+### 5. Running Services
+![Services](service-status.png)
+
+### 6. PHP Database Connectivity
+![PHP Output](php-output.png)
+
+### 7. Student Registration Form
+![Student Form](student-form.png)
+
+### 8. Database Verification
+![Database](database-output.png)
 
 ## 📚 Key Learnings
 
